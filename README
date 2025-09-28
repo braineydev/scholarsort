@@ -1,0 +1,21 @@
+## 🚀 How It Works
+
+1. Scholarships are stored in a static JavaScript array (`data.js`).
+2. Users filter scholarships using dropdowns and keyword input.
+3. Matching scholarships are displayed as Bootstrap cards.
+4. Users can save scholarships to a tracker with status and notes.
+5. Deadline alerts appear as Bootstrap toasts when a deadline is near.
+
+## 📸 Screenshots
+
+_(Add screenshots of the landing page, finder, and tracker here)_
+
+## 📌 Future Improvements
+
+- Add calendar view for deadlines
+- Enable user-submitted scholarships
+- Integrate external APIs for live scholarship data
+
+## 👨‍💻 Built By
+
+Aloo John Brainey— a methodical and creative developer passionate about web design, storytelling, and student empowerment.
